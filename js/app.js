@@ -95,10 +95,17 @@ home() {
   </section>
   <section class="section" style="padding-top:0">
     <div class="container">
-      <div class="card reveal" style="display:grid;grid-template-columns:auto 1fr auto;gap:1.5rem;align-items:center;background:linear-gradient(120deg,var(--navy),var(--violet));color:#fff;border:0">
-        <img src="img/author.jpg" alt="Ахметова Гулнур Кудасовна" style="width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid rgba(255,255,255,.4)">
-        <div><span class="eyebrow" style="color:var(--teal-2)">Автор</span><h3 style="font-size:1.4rem;margin:.2rem 0">Ахметова Гулнур Кудасовна</h3><p style="color:#d6d8ff">Баспа ісі магистрі · Педагог-эксперт · Полиграфия оқытушысы</p></div>
-        <a class="btn btn-teal" href="#/author">Толығырақ</a>
+      <div class="card reveal home-author">
+        <div class="ha-info">
+          <img src="img/author.jpg" alt="Ахметова Гулнур Кудасовна">
+          <span class="eyebrow" style="color:var(--teal-2)">Автор</span>
+          <h3>Ахметова Гулнур Кудасовна</h3>
+          <p>Баспа ісі магистрі · Педагог-эксперт · Полиграфия оқытушысы</p>
+          <div class="ha-facts"><span>🏅 Куәлік №29</span><span>📅 03.02.2026</span><span>📜 Сараптамалық кеңес, №1 хаттама</span></div>
+          <p class="ha-note">«Басуға дейінгі үрдіс: баспалық бағдарламалар» тақырыбындағы әдістемелік нұсқаулықтың құрастырушы авторы екендігі Қалалық білім берудегі жаңа технологиялардың ғылыми-әдістемелік орталығының куәлігімен расталған.</p>
+          <a class="btn btn-teal" href="#/author">Автор туралы толығырақ →</a>
+        </div>
+        <figure class="ha-cert"><img src="img/certificate.jpg" alt="Куәлік / Свидетельство №29"><figcaption>Куәлік / Свидетельство · тіркеу №29. Үлкейту үшін басыңыз.</figcaption></figure>
       </div>
     </div>
   </section>`;
@@ -230,7 +237,23 @@ qorytyndy() {
 
 author() {
   return `${pageHead('Автор', 'Автор туралы', '')}
-  <section class="section"><div class="container author">
+  <section class="section">
+  <div class="container cert-top">
+    <div class="section-head reveal"><div><span class="eyebrow">Куәлік</span><h2 class="h-xl">Авторлықты растайтын куәлік</h2></div></div>
+    <div class="cert-grid">
+      <figure class="reveal cert"><img src="img/certificate.jpg" alt="Куәлік / Свидетельство №29" style="aspect-ratio:auto;object-fit:contain"><figcaption>Куәлік / Свидетельство, тіркеу нөмірі №29. Үлкейту үшін басыңыз.</figcaption></figure>
+      <div class="card reveal">
+        <div class="icon">🏅</div>
+        <h3>Қалалық білім берудегі жаңа технологиялардың ғылыми-әдістемелік орталығы</h3>
+        <p style="margin-bottom:1rem">Ахметова Гулнур Кудасовнаның «Басуға дейінгі үрдіс: баспалық бағдарламалар» тақырыбындағы әдістемелік нұсқаулықтың құрастырушы авторы екендігі расталды.</p>
+        <div class="crit" style="grid-template-columns:repeat(2,1fr)">
+          <div><b>03.02.2026</b>Берілген күні</div><div><b>№29</b>Тіркеу нөмірі</div>
+          <div><b>№1</b>Хаттама</div><div><b>Сараптамалық</b>кеңес шешімі</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container author">
     <div class="portrait reveal"><img src="img/author.jpg" alt="Ахметова Гулнур Кудасовна"></div>
     <div class="reveal">
       <span class="eyebrow">Автор</span>
@@ -260,20 +283,7 @@ author() {
       <div class="skills"><span>🇰🇿 Қазақ тілі</span><span>Орыс тілі</span><span>Ағылшын тілі</span></div>
     </div>
   </div>
-  <div class="container" style="margin-top:4rem">
-    <div class="section-head reveal"><div><span class="eyebrow">Куәлік</span><h2 class="h-xl">Авторлықты растайтын куәлік</h2></div></div>
-    <div class="grid g2" style="align-items:center">
-      <figure class="reveal cert"><img src="img/certificate.jpg" alt="Куәлік / Свидетельство №29" style="aspect-ratio:auto;object-fit:contain"><figcaption>Куәлік / Свидетельство, тіркеу нөмірі №29. Үлкейту үшін басыңыз.</figcaption></figure>
-      <div class="card reveal">
-        <div class="icon">🏅</div>
-        <h3>Қалалық білім берудегі жаңа технологиялардың ғылыми-әдістемелік орталығы</h3>
-        <p style="margin-bottom:1rem">Ахметова Гулнур Кудасовнаның «Басуға дейінгі үрдіс: баспалық бағдарламалар» тақырыбындағы әдістемелік нұсқаулықтың құрастырушы авторы екендігі расталды.</p>
-        <div class="crit" style="grid-template-columns:repeat(2,1fr)">
-          <div><b>03.02.2026</b>Берілген күні</div><div><b>№29</b>Тіркеу нөмірі</div>
-          <div><b>№1</b>Хаттама</div><div><b>Сараптамалық</b>кеңес шешімі</div>
-        </div>
-      </div>
-    </div>
+  <div class="container" style="margin-top:3rem">
     <figure class="reveal" style="max-width:900px;margin:3rem auto 0"><img src="img/book-cover.jpg" alt="«Басуға дейінгі үрдіс: баспалық бағдарламалар»" style="aspect-ratio:auto"><figcaption>«Басуға дейінгі үрдіс: баспалық бағдарламалар»</figcaption></figure>
   </div>
   </section>`;
