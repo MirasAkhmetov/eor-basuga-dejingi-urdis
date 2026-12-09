@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Басуға дейінгі үрдіс: баспалық бағдарламалар — цифрлық оқу ресурсы</title>
+<meta name="description" content="Г.К. Ахметованың «Басуға дейінгі үрдіс: баспалық бағдарламалар» оқу құралы негізіндегі цифрлық оқу ресурсы: 18 зертханалық жұмыс, тест, глоссарий.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='25,5 75,5 100,50 75,95 25,95 0,50' fill='%232f3a8f'/><polygon points='37,25 63,25 76,50 63,75 37,75 24,50' fill='%232fb4ac'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="gov">
+  <div class="container">
+    <div><b>Қазақстан Республикасының Оқу-ағарту министрлігі</b> · Алматы қаласы Білім басқармасы · «Принтмедиа технологиялар колледжі» КМҚК</div>
+    <div class="tools" aria-label="Көру баптаулары">
+      <button id="fsMinus" title="Қаріпті кішірейту">А−</button>
+      <button id="fsPlus" title="Қаріпті үлкейту">А+</button>
+      <button id="themeBtn" title="Түнгі режим">◐</button>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="#/">
+      <span class="logo"><i></i><i></i><i></i></span>
+      <span>Басуға дейінгі үрдіс<small>ЦИФРЛЫҚ ОҚУ РЕСУРСЫ</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#/" data-r="home">Басты бет</a></li>
+      <li><a href="#/kirispe" data-r="kirispe">Кіріспе</a></li>
+      <li><a href="#/labs" data-r="labs">Зертханалық жұмыстар</a></li>
+      <li><a href="#/test" data-r="test">Тест</a></li>
+      <li><a href="#/glossary" data-r="glossary">Глоссарий</a></li>
+      <li><a href="#/qorytyndy" data-r="qorytyndy">Қорытынды</a></li>
+      <li><a href="#/author" data-r="author">Автор</a></li>
+      <li><a href="#/contact" data-r="contact">Байланыс</a></li>
+    </ul>
+    <div class="progress-pill" title="Орындалған зертханалық жұмыстар">
+      <div class="ring" id="ring"><span id="ringTxt">0</span></div><span class="lbl" id="ringLbl">0 / 18</span>
+    </div>
+    <button class="burger" id="burger" aria-label="Мәзір"><span></span></button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>Басуға дейінгі үрдіс: баспалық бағдарламалар</h4>
+        <p style="font-size:.9rem;max-width:460px">Техникалық және кәсіптік білім беру ұйымдарының арнайы пән оқытушылары мен полиграфия саласында білім алушыларға арналған цифрлық оқу ресурсы. Автор: Ахметова Г.К.</p>
+      </div>
+      <div>
+        <h4>Бөлімдер</h4>
+        <a href="#/kirispe">Кіріспе</a><a href="#/labs">Зертханалық жұмыстар</a><a href="#/test">Қорытынды тест</a><a href="#/glossary">Глоссарий</a>
+      </div>
+      <div>
+        <h4>Ресурс</h4>
+        <a href="#/qorytyndy">Қорытынды</a><a href="#/author">Автор туралы</a><a href="#/contact">Байланыс</a>
+      </div>
+    </div>
+    <div class="copy"><span>© Ахметова Г.К., 2026 · Алматы</span><span>Оқу құралы негізінде: «Басуға дейінгі үрдіс: баспалық бағдарламалар», 2022</span></div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="Жоғары">↑</button>
+<div class="toast" id="toast"></div>
+<canvas id="confetti"></canvas>
+
+<script src="js/labs.js"></script>
+<script src="js/test.js"></script>
+<script src="js/glossary.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
