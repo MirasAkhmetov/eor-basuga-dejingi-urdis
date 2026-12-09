@@ -238,6 +238,16 @@ qorytyndy() {
 author() {
   return `${pageHead('Автор', 'Автор туралы', '')}
   <section class="section">
+  <div class="container author">
+    <div class="portrait reveal"><img src="img/author.jpg" alt="Ахметова Гулнур Кудасовна"></div>
+    <div class="reveal">
+      <span class="eyebrow">Автор</span>
+      <h2 class="h-xl" style="margin:.3rem 0 0">Ахметова Гулнур Кудасовна</h2>
+      <div class="titles"><span>Баспа ісі магистрі</span><span>Педагог-эксперт</span><span>Полиграфия оқытушысы</span></div>
+      <p class="lead" style="color:var(--text)">14 жыл тәжірибесі бар полиграфия және баспа ісі саласының маманы. Өнертану ғылымдарының магистрі ретінде болашақ мамандарды даярлап, заманауи баспа технологияларын оқытады.</p>
+      <p class="muted">«Принтмедиа технологиялар колледжінің» арнайы пәндер мұғалімі. Полиграфия саласы бойынша инженер-технолог, әл-Фараби атындағы Қазақ ұлттық университетінің магистрі. «Басуға дейінгі үрдіс: баспалық бағдарламалар» әдістемелік нұсқаулығының авторы (2026 ж.).</p>
+    </div>
+  </div>
   <div class="container cert-top">
     <div class="section-head reveal"><div><span class="eyebrow">Куәлік</span><h2 class="h-xl">Авторлықты растайтын куәлік</h2></div></div>
     <div class="cert-grid">
@@ -253,14 +263,7 @@ author() {
       </div>
     </div>
   </div>
-  <div class="container author">
-    <div class="portrait reveal"><img src="img/author.jpg" alt="Ахметова Гулнур Кудасовна"></div>
-    <div class="reveal">
-      <span class="eyebrow">Автор</span>
-      <h2 class="h-xl" style="margin:.3rem 0 0">Ахметова Гулнур Кудасовна</h2>
-      <div class="titles"><span>Баспа ісі магистрі</span><span>Педагог-эксперт</span><span>Полиграфия оқытушысы</span></div>
-      <p class="lead" style="color:var(--text)">14 жыл тәжірибесі бар полиграфия және баспа ісі саласының маманы. Өнертану ғылымдарының магистрі ретінде болашақ мамандарды даярлап, заманауи баспа технологияларын оқытады.</p>
-      <p class="muted">«Принтмедиа технологиялар колледжінің» арнайы пәндер мұғалімі. Полиграфия саласы бойынша инженер-технолог, әл-Фараби атындағы Қазақ ұлттық университетінің магистрі. «Басуға дейінгі үрдіс: баспалық бағдарламалар» әдістемелік нұсқаулығының авторы (2026 ж.).</p>
+  <div class="container author-rest">
       <div class="grid g2" style="margin-top:2rem">
         <div><h3>Білімі мен тәжірибесі</h3>
           <div class="timeline">
@@ -281,7 +284,6 @@ author() {
       <div class="skills">${['Жобаларды басқару', 'Қоғаммен байланыс', 'Командалық жұмыс', 'Уақытты басқару', 'Басқарушылық қабілет', 'Тиімді коммуникация', 'Сын тұрғысынан ойлау', 'Цифрлық маркетинг'].map(s => `<span>${s}</span>`).join('')}</div>
       <h3 style="margin-top:1.6rem">Тілдер</h3>
       <div class="skills"><span>🇰🇿 Қазақ тілі</span><span>Орыс тілі</span><span>Ағылшын тілі</span></div>
-    </div>
   </div>
   <div class="container" style="margin-top:3rem">
     <figure class="reveal" style="max-width:900px;margin:3rem auto 0"><img src="img/book-cover.jpg" alt="«Басуға дейінгі үрдіс: баспалық бағдарламалар»" style="aspect-ratio:auto"><figcaption>«Басуға дейінгі үрдіс: баспалық бағдарламалар»</figcaption></figure>

@@ -344,3 +344,8 @@ figure.ha-cert{background:#fff;padding:.7rem;border-radius:16px;box-shadow:0 30p
 figure.ha-cert:hover{transform:rotate(0) scale(1.02)}
 figure.ha-cert img{aspect-ratio:auto;object-fit:contain}
 figure.ha-cert figcaption{color:#626a8f}
+
+.cert-top{margin:4.5rem auto;padding:4rem 0 0;border-bottom:0;border-top:1px dashed var(--line)}
+.author-rest{border-top:1px dashed var(--line);padding-top:3.5rem}
+.author-rest>.grid{margin-top:0!important}
+.author{align-items:center}
