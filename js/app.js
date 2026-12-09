@@ -53,7 +53,7 @@ home() {
     </div>
     <div class="container">
       <div>
-        <div class="hero-author">Ахметова Гүлнұр</div>
+        <div class="hero-author">Ахметова Гулнур Кудасовна</div>
         <div class="band"><p class="t1">Басуға дейінгі үрдіс:</p><h1 class="t2"><span>Баспалық</span><span>бағдарламалар</span></h1></div>
         <p class="lead">Әдістемелік құрал · цифрлық оқу ресурсы. Полиграфия саласында білім алушыларға арналған 18 зертханалық жұмыс, интерактивті тесттер, глоссарий және практикалық тапсырмалар.</p>
         <div class="cta">
@@ -63,8 +63,8 @@ home() {
         </div>
       </div>
       <div class="cover-card" id="cover">
-        <img src="img/book-cover.jpg" alt="«Басуға дейінгі үрдіс: баспалық бағдарламалар» оқу құралы">
-        <div class="badge top"><b>2022</b> оқу құралы</div>
+        <img src="img/book-cover.jpg" alt="«Басуға дейінгі үрдіс: баспалық бағдарламалар» әдістемелік нұсқаулығы">
+        <div class="badge top"><b>2026</b> әдістемелік<br>нұсқаулық</div>
         <div class="badge"><b>18</b> зертханалық<br>жұмыс</div>
       </div>
     </div>
@@ -79,7 +79,7 @@ home() {
   </div>
   <section class="section">
     <div class="container">
-      <div class="section-head reveal"><div><span class="eyebrow">Ресурс туралы</span><h2 class="h-xl">Оқу құралынан — цифрлық форматқа</h2></div></div>
+      <div class="section-head reveal"><div><span class="eyebrow">Ресурс туралы</span><h2 class="h-xl">Әдістемелік нұсқаулықтан — цифрлық форматқа</h2></div></div>
       <div class="grid g3">
         <div class="card reveal"><div class="icon">🎯</div><h3>Мақсаты</h3><p>Білім алушылардың басуға дейінгі дайындық үдерісі бойынша теориялық білімдерін жетілдіру, баспалық бағдарламалармен жұмыс істеу дағдыларын қалыптастыру және кәсіби құзыреттіліктерін дамыту.</p></div>
         <div class="card reveal"><div class="icon">🧩</div><h3>Ерекшелігі</h3><p>Оқу материалдарын цифрлық форматта жүйелеу, мәтіндік және графикалық ақпаратты өңдеу, басылым макетін әзірлеу және баспаға дайындау бойынша практикалық тапсырмалар.</p></div>
@@ -108,8 +108,8 @@ kirispe() {
   return `${pageHead('Кіріспе', 'Ресурсқа кіріспе', 'Цифрлық оқу ресурсының мақсаты, құрылымы және онымен жұмыс істеу тәртібі.')}
   <section class="section"><div class="container" style="max-width:960px">
     <div class="prose reveal">
-      <p>«Басуға дейінгі үрдіс: баспалық бағдарламалар» атты 2022 жылы жарық көрген оқу құралы негізінде цифрлық оқу ресурсы әзірленді. Ресурс техникалық және кәсіптік білім беру ұйымдарының арнайы пән оқытушылары мен полиграфия саласында білім алушыларға арналған.</p>
-      <p>Оқу құралында баспа саласындағы графикалық, мәтіндік бағдарламалар туралы мәліметтер мен олардың технологиялық мүмкіндіктері қарастырылады: түпнұсқа ұғымы, баспалық қаріптер мен өлшем жүйелері, басылымды беттеу, суреттің түстік коррекциясы, Adobe Photoshop, Adobe InDesign, CorelDRAW бағдарламаларының жұмыс істеу тәртібі және корректура.</p>
+      <p>«Басуға дейінгі үрдіс: баспалық бағдарламалар» тақырыбындағы әдістемелік нұсқаулық (2026 жылғы 3 ақпан, сараптамалық кеңес шешімі, №1 хаттама) негізінде цифрлық оқу ресурсы әзірленді. Ресурс техникалық және кәсіптік білім беру ұйымдарының арнайы пән оқытушылары мен полиграфия саласында білім алушыларға арналған.</p>
+      <p>Әдістемелік нұсқаулықта баспа саласындағы графикалық, мәтіндік бағдарламалар туралы мәліметтер мен олардың технологиялық мүмкіндіктері қарастырылады: түпнұсқа ұғымы, баспалық қаріптер мен өлшем жүйелері, басылымды беттеу, суреттің түстік коррекциясы, Adobe Photoshop, Adobe InDesign, CorelDRAW бағдарламаларының жұмыс істеу тәртібі және корректура.</p>
     </div>
     <div class="quote reveal" style="margin:2rem 0">Кез келген іске кіріспес бұрын оның техникалық қауіпсіздік шараларымен танысуымыз шарт. Сондықтан ресурстың бірінші зертханалық жұмысы — техникалық қауіпсіздік ережелері.</div>
     <div class="grid g2">
@@ -118,12 +118,12 @@ kirispe() {
     </div>
     <h2 class="reveal" style="margin-top:3rem">Ресурстың құрылымы</h2>
     <div class="grid g4" style="margin-top:1rem">
-      ${[['📘', 'Кіріспе', 'Ресурстың мақсаты мен құрылымы'], ['🧪', '18 зертханалық жұмыс', 'Теория, жұмыс барысы, тапсырмалар, тест'], ['📝', 'Қорытынды тест', 'Оқу құралындағы 30 тест тапсырмасы'], ['📖', 'Глоссарий', `${GL.length} кәсіби термин`]].map(x => `<div class="card reveal"><div class="icon">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('')}
+      ${[['📘', 'Кіріспе', 'Ресурстың мақсаты мен құрылымы'], ['🧪', '18 зертханалық жұмыс', 'Теория, жұмыс барысы, тапсырмалар, тест'], ['📝', 'Қорытынды тест', 'Әдістемелік нұсқаулықтағы 30 тест тапсырмасы'], ['📖', 'Глоссарий', `${GL.length} кәсіби термин`]].map(x => `<div class="card reveal"><div class="icon">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('')}
     </div>
     <h2 class="reveal" style="margin-top:3rem">Зертханалық жұмыстың құрылымы</h2>
     <ul class="check-list reveal">
       <li><b>Жұмыстың мақсаты</b> және қажетті құрал-жабдықтар (бағдарламалар).</li>
-      <li><b>Теориялық мәлімет</b> — оқу құралынан алынған негізгі ұғымдар, кестелер мен суреттер.</li>
+      <li><b>Теориялық мәлімет</b> — әдістемелік нұсқаулықтан алынған негізгі ұғымдар, кестелер мен суреттер.</li>
       <li><b>Жұмыс барысы</b> — қадамдық нұсқаулық; орындалған қадамды белгілеп отыруға болады.</li>
       <li><b>Өзіндік тапсырмалар</b> және <b>бақылау сұрақтары</b> (жауапты сол жерде жазуға болады).</li>
       <li><b>Тест</b> — 5 сұрақ, нәтижесі бірден тексеріледі. 60% және одан жоғары нәтиже жұмысты «орындалды» деп белгілейді.</li>
@@ -167,7 +167,7 @@ lab(q, id) {
       <div class="block" id="goal"><h2><span class="ic">🎯</span>Жұмыстың мақсаты</h2><p class="goal">${l.goal}</p>
         <h4>Құрал-жабдықтар</h4><div class="toolbox">${l.tools.map(t => `<span>${t}</span>`).join('')}</div></div>
       <div class="block" id="theory"><h2><span class="ic">📘</span>Теориялық мәлімет</h2><div class="prose">${theory}</div></div>
-      ${l.img ? `<div class="block" id="figs"><h2><span class="ic">🖼</span>Суреттер</h2><div class="figs">${l.img.map(i => `<figure><img loading="lazy" src="${i.src}" alt="${esc(i.cap)}"><figcaption>${i.cap}</figcaption></figure>`).join('')}</div><p class="muted" style="font-size:.8rem;margin:.8rem 0 0">Суреттер оқу құралынан алынды. Үлкейту үшін басыңыз.</p></div>` : ''}
+      ${l.img ? `<div class="block" id="figs"><h2><span class="ic">🖼</span>Суреттер</h2><div class="figs">${l.img.map(i => `<figure><img loading="lazy" src="${i.src}" alt="${esc(i.cap)}"><figcaption>${i.cap}</figcaption></figure>`).join('')}</div><p class="muted" style="font-size:.8rem;margin:.8rem 0 0">Суреттер әдістемелік нұсқаулықтан алынды. Үлкейту үшін басыңыз.</p></div>` : ''}
       <div class="block" id="steps"><h2><span class="ic">🛠</span>Жұмыс барысы</h2><p class="muted" style="margin-top:0;font-size:.88rem">Орындалған қадамды басып белгілеңіз.</p>
         <ol class="steps">${l.steps.map((s, i) => `<li data-i="${i}" class="${steps.includes(i) ? 'ok' : ''}"><span>${s}</span></li>`).join('')}</ol></div>
       <div class="block" id="tasks"><h2><span class="ic">✍️</span>Өзіндік тапсырмалар</h2><ol class="tasklist">${l.tasks.map(t => `<li>${t}</li>`).join('')}</ol></div>
@@ -182,7 +182,7 @@ lab(q, id) {
 },
 
 test() {
-  return `${pageHead('Тест', 'Қорытынды тест', 'Оқу құралындағы 30 тест тапсырмасы. Әр сұраққа бір дұрыс жауап таңдаңыз, соңында нәтижені көресіз.')}
+  return `${pageHead('Тест', 'Қорытынды тест', 'Әдістемелік нұсқаулықтағы 30 тест тапсырмасы. Әр сұраққа бір дұрыс жауап таңдаңыз, соңында нәтижені көресіз.')}
   <section class="section"><div class="container quiz-shell"><div class="card" id="ft"></div></div></section>`;
 },
 
@@ -237,7 +237,7 @@ author() {
       <h2 class="h-xl" style="margin:.3rem 0 0">Ахметова Гулнур Кудасовна</h2>
       <div class="titles"><span>Баспа ісі магистрі</span><span>Педагог-эксперт</span><span>Полиграфия оқытушысы</span></div>
       <p class="lead" style="color:var(--text)">14 жыл тәжірибесі бар полиграфия және баспа ісі саласының маманы. Өнертану ғылымдарының магистрі ретінде болашақ мамандарды даярлап, заманауи баспа технологияларын оқытады.</p>
-      <p class="muted">«Принтмедиа технологиялар колледжінің» арнайы пәндер мұғалімі. Полиграфия саласы бойынша инженер-технолог, әл-Фараби атындағы Қазақ ұлттық университетінің магистрі. «Басуға дейінгі үрдіс: баспалық бағдарламалар» оқу құралының авторы (2022 ж.).</p>
+      <p class="muted">«Принтмедиа технологиялар колледжінің» арнайы пәндер мұғалімі. Полиграфия саласы бойынша инженер-технолог, әл-Фараби атындағы Қазақ ұлттық университетінің магистрі. «Басуға дейінгі үрдіс: баспалық бағдарламалар» әдістемелік нұсқаулығының авторы (2026 ж.).</p>
       <div class="grid g2" style="margin-top:2rem">
         <div><h3>Білімі мен тәжірибесі</h3>
           <div class="timeline">
@@ -249,7 +249,7 @@ author() {
           <div class="timeline">
             <div class="tl"><b>2018</b><span>«Мәңгілік ел» ұлттық идеясы</span></div>
             <div class="tl"><b>2020</b><span>«Ұстаз — мектеп тірегі»</span></div>
-            <div class="tl"><b>2022</b><span>«Басуға дейінгі үрдіс: Баспалық бағдарламалар» оқу құралы</span></div>
+            <div class="tl"><b>2026, 3 ақпан</b><span>«Басуға дейінгі үрдіс: баспалық бағдарламалар» әдістемелік нұсқаулығы</span></div>
           </div></div>
       </div>
       <h3 style="margin-top:1rem">Компьютерлік дағдылар</h3>
@@ -260,7 +260,22 @@ author() {
       <div class="skills"><span>🇰🇿 Қазақ тілі</span><span>Орыс тілі</span><span>Ағылшын тілі</span></div>
     </div>
   </div>
-  <div class="container" style="margin-top:3rem"><figure class="reveal" style="cursor:zoom-in;max-width:900px;margin:auto"><img src="img/book-cover.jpg" alt="Оқу құралы" style="aspect-ratio:auto"><figcaption>«Басуға дейінгі үрдіс: баспалық бағдарламалар» оқу құралы, 2022 ж.</figcaption></figure></div>
+  <div class="container" style="margin-top:4rem">
+    <div class="section-head reveal"><div><span class="eyebrow">Куәлік</span><h2 class="h-xl">Авторлықты растайтын куәлік</h2></div></div>
+    <div class="grid g2" style="align-items:center">
+      <figure class="reveal cert"><img src="img/certificate.jpg" alt="Куәлік / Свидетельство №29" style="aspect-ratio:auto;object-fit:contain"><figcaption>Куәлік / Свидетельство, тіркеу нөмірі №29. Үлкейту үшін басыңыз.</figcaption></figure>
+      <div class="card reveal">
+        <div class="icon">🏅</div>
+        <h3>Қалалық білім берудегі жаңа технологиялардың ғылыми-әдістемелік орталығы</h3>
+        <p style="margin-bottom:1rem">Ахметова Гулнур Кудасовнаның «Басуға дейінгі үрдіс: баспалық бағдарламалар» тақырыбындағы әдістемелік нұсқаулықтың құрастырушы авторы екендігі расталды.</p>
+        <div class="crit" style="grid-template-columns:repeat(2,1fr)">
+          <div><b>03.02.2026</b>Берілген күні</div><div><b>№29</b>Тіркеу нөмірі</div>
+          <div><b>№1</b>Хаттама</div><div><b>Сараптамалық</b>кеңес шешімі</div>
+        </div>
+      </div>
+    </div>
+    <figure class="reveal" style="max-width:900px;margin:3rem auto 0"><img src="img/book-cover.jpg" alt="«Басуға дейінгі үрдіс: баспалық бағдарламалар»" style="aspect-ratio:auto"><figcaption>«Басуға дейінгі үрдіс: баспалық бағдарламалар»</figcaption></figure>
+  </div>
   </section>`;
 },
 
